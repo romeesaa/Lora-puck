@@ -22,8 +22,27 @@ i was able to learn abt routing, and alot of other theory as mentioned in my jou
 
 
 
+## Bill of Materials (BOM)
 
-# bom
+| Reference | Qty | Value | Footprint | Unit Price (USD) | Line Total (USD) |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| AE1 | 1 | Antenna | `Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical` | $0.05 | $0.05 |
+| C1 | 1 | 47nF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.01 |
+| C2 | 1 | 47pF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.01 |
+| C3,C4 | 2 | 10uF | `Capacitor_SMD:C_0402_1005Metric` | $0.03 | $0.06 |
+| C5 | 1 | 1nF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.01 |
+| C6 | 1 | 36pF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.01 |
+| C7,C8 | 2 | 3.3pF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.02 |
+| C9,C13,C14* | 12 | 100nF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.12 |
+| C10 | 1 | 470nF | `Capacitor_SMD:C_0402_1005Metric` | $0.02 | $0.02 |
+| C11,C12 | 2 | 15pF | `Capacitor_SMD:C_0402_1005Metric` | $0.01 | $0.02 |
+| C16,C18 | 2 | 1uF | `Capacitor_SMD:C_0402_1005Metric` | $0.02 | $0.04 |
+| FB1 | 1 | FerriteBead_Small | `Inductor_SMD:L_0402_1005Metric` | $0.02 | $0.02 |
+| FL1 | 1 | [0900FM15K0039](https://www.johansontechnology.com/datasheets/0900FM15K0039/0900FM15K0039.pdf) | `RF_Converter` (see KiCad) | $0.45 | $0.45 |
+| J1 | 1 | [USB_C_Receptacle_USB2.0_16P](https://www.usb.org/sites/default/files/documents/usb_type-c.zip) | `Connector` (see KiCad) | $0.25 | $0.25 |
+| L1 | 1 | 47nH | `Inductor_SMD:L_0402_1005Metric` | $0.03 | $0.03 |
+| L2 | 1 | 9.1nH | `Inductor_SMD:L_0402_1005Metric` | $0.03 | $0.03 |
+| **Estimated Per-Board Cost (Components Only)** | **1** | **$5.51** | Excludes PCB, assembly & shipping |
 
 
 
