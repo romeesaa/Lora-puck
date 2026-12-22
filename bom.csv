@@ -1,0 +1,33 @@
+Reference,Qty,Value,Footprint,Datasheet,Unit_Price_USD,Line_Total_USD
+AE1,1,Antenna,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,,0.05,0.05
+C1,1,47nF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.01
+C2,1,47pF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.01
+"C3,C4",2,10uF,Capacitor_SMD:C_0402_1005Metric,,0.03,0.06
+C5,1,1nF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.01
+C6,1,36pF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.01
+"C7,C8",2,3.3pF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.02
+"C9,C13,C14",12,100nF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.12
+C10,1,470nF,Capacitor_SMD:C_0402_1005Metric,,0.02,0.02
+"C11,C12",2,15pF,Capacitor_SMD:C_0402_1005Metric,,0.01,0.02
+"C16,C18",2,1uF,Capacitor_SMD:C_0402_1005Metric,,0.02,0.04
+FB1,1,FerriteBead_Small,Inductor_SMD:L_0402_1005Metric,,0.02,0.02
+FL1,1,0900FM15K0039,RF_Converter (truncated in image),https://www.johansontechnology.com/datasheets/0900FM15K0039/0900FM15K0039.pdf,0.45,0.45
+J1,1,USB_C_Receptacle_USB2.0_16P,Connector (truncated in image),https://www.usb.org/sites/default/files/documents/usb_type-c.zip,0.25,0.25
+L1,1,47nH,Inductor_SMD:L_0402_1005Metric,,0.03,0.03
+L2,1,9.1nH,Inductor_SMD:L_0402_1005Metric,,0.03,0.03
+L3,1,15uH,Inductor_SMD:L_0402_1005Metric,,0.04,0.04
+"R1,R8",2,5.1k,Resistor_SMD:R_0402_1005Metric,,0.01,0.02
+R2,1,100,Resistor_SMD:R_0402_1005Metric,,0.01,0.01
+"R3,R7",2,1k,Resistor_SMD:R_0402_1005Metric,,0.01,0.02
+R4,1,R,Resistor_SMD:R_0402_1005Metric,,0.01,0.01
+"R5,R6",2,27.4,Resistor_SMD:R_0402_1005Metric,,0.01,0.02
+SW1,1,RESET,Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS,,0.06,0.06
+SW2,1,BOOTSEL,Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS,,0.06,0.06
+U1,1,PE4259,Package_TO_SOT_SMD (truncated in image),https://lcsc.com/datasheet/lcsc_datasheet_2409301504_pSemi-PE4259-63_C470892.pdf,0.63,0.63
+U2,1,AP2112K-3.3,Package_TO_SOT_SMD (truncated in image),https://www.diodes.com/assets/Datasheets/AP2112.pdf,0.08,0.08
+U3,1,SX1262IMLTRT,Package_DFN_QFN (truncated in image),https://semtech.file.force.com/sfc/dist/version/download/?oid=00DE0000000JelG&ids=0682R00000IjPWSQA3&d=%2Fa%2F2R000000Un7F%2FkDAr9ZAo3cJLc4F2cBdUsMftpT2vsOICP7NmvMo,1.75,1.75
+U4,1,W25Q128JVS,Package_SO (truncated in image),https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf,0.56,0.56
+U6,1,RP2040,Package_DFN_QFN (truncated in image),https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf,0.8,0.8
+Y1,1,32MHz,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,0.15,0.15
+Y2,1,12MHz,Crystal:Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm,,0.15,0.15
+TOTAL,49,,,,,5.51
